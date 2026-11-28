@@ -7,7 +7,7 @@
   "tintColor": "#D3172F",
   "apps": [
     {
-      "name": "PokéVeille",
+      "name": "PokeVeille",
       "bundleIdentifier": "fr.pokeveille.compagnon",
       "developerName": "PokéVeille",
       "subtitle": "Compagnon de PokéVeille sur le Wi-Fi",
@@ -18,12 +18,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.0",
-          "buildVersion": "1",
+          "version": "1.0.1",
+          "buildVersion": "2",
           "date": "2026-11-28",
-          "localizedDescription": "Première version : appairage par l’adresse du PC et un code à 6 chiffres, l’appli du PC dans une vue web, liens ouverts dans Safari ; appui long à trois doigts pour changer de PC. Demande la version de PokéVeille sur le PC qui contient le compagnon.",
-          "downloadURL": "https://github.com/james3756/PokeVeille-source/releases/download/v1.0.0/PokeVeille.ipa",
-          "size": 161946,
+          "localizedDescription": "Le nom de l’appli s’écrit sans accent (« PokeVeille ») : SideStore refusait d’installer la 1.0.0, Apple n’acceptant pas d’accent dans le nom d’identifiant d’une appli. Sinon identique à la 1.0.0 : appairage par l’adresse du PC et un code à 6 chiffres, l’appli du PC dans une vue web, liens ouverts dans Safari ; appui long à trois doigts pour changer de PC.",
+          "downloadURL": "https://github.com/james3756/PokeVeille-source/releases/download/v1.0.1/PokeVeille.ipa",
+          "size": 161950,
           "minOSVersion": "16.4"
         }
       ],
@@ -34,11 +34,11 @@
           "NSCameraUsageDescription": "PokéVeille peut prendre une photo quand une page de l’appli te le propose."
         }
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "versionDate": "2026-11-28",
-      "versionDescription": "Première version : appairage par l’adresse du PC et un code à 6 chiffres, l’appli du PC dans une vue web, liens ouverts dans Safari ; appui long à trois doigts pour changer de PC. Demande la version de PokéVeille sur le PC qui contient le compagnon.",
-      "downloadURL": "https://github.com/james3756/PokeVeille-source/releases/download/v1.0.0/PokeVeille.ipa",
-      "size": 161946
+      "versionDescription": "Le nom de l’appli s’écrit sans accent (« PokeVeille ») : SideStore refusait d’installer la 1.0.0, Apple n’acceptant pas d’accent dans le nom d’identifiant d’une appli. Sinon identique à la 1.0.0 : appairage par l’adresse du PC et un code à 6 chiffres, l’appli du PC dans une vue web, liens ouverts dans Safari ; appui long à trois doigts pour changer de PC.",
+      "downloadURL": "https://github.com/james3756/PokeVeille-source/releases/download/v1.0.1/PokeVeille.ipa",
+      "size": 161950
     }
   ],
   "news": []
