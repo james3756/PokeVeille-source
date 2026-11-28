@@ -1,0 +1,45 @@
+{
+  "name": "PokéVeille",
+  "identifier": "fr.pokeveille.source",
+  "subtitle": "L’appli de ton PC sur ton iPhone",
+  "description": "Compagnon iPhone de PokéVeille : l’appli de ton PC (sorties, stocks, cartes, collection, invitations) sur ton iPhone, par ton Wi-Fi. Le PC reste le moteur et garde tes données : il faut PokéVeille ouvert sur le PC, et « Connecter un iPhone… » dans le menu de son icône pour l’adresse et le code à 6 chiffres.",
+  "iconURL": "https://raw.githubusercontent.com/james3756/PokeVeille-source/main/icon.png",
+  "tintColor": "#D3172F",
+  "apps": [
+    {
+      "name": "PokéVeille",
+      "bundleIdentifier": "fr.pokeveille.compagnon",
+      "developerName": "PokéVeille",
+      "subtitle": "Compagnon de PokéVeille sur le Wi-Fi",
+      "localizedDescription": "Compagnon iPhone de PokéVeille : l’appli de ton PC (sorties, stocks, cartes, collection, invitations) sur ton iPhone, par ton Wi-Fi. Le PC reste le moteur et garde tes données : il faut PokéVeille ouvert sur le PC, et « Connecter un iPhone… » dans le menu de son icône pour l’adresse et le code à 6 chiffres.",
+      "iconURL": "https://raw.githubusercontent.com/james3756/PokeVeille-source/main/icon.png",
+      "tintColor": "#D3172F",
+      "category": "utilities",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-11-28",
+          "localizedDescription": "Première version : appairage par l’adresse du PC et un code à 6 chiffres, l’appli du PC dans une vue web, liens ouverts dans Safari ; appui long à trois doigts pour changer de PC. Demande la version de PokéVeille sur le PC qui contient le compagnon.",
+          "downloadURL": "https://github.com/james3756/PokeVeille-source/releases/download/v1.0.0/PokeVeille.ipa",
+          "size": 161946,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "PokéVeille se connecte à l’appli sur ton PC, par ton Wi-Fi.",
+          "NSCameraUsageDescription": "PokéVeille peut prendre une photo quand une page de l’appli te le propose."
+        }
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-11-28",
+      "versionDescription": "Première version : appairage par l’adresse du PC et un code à 6 chiffres, l’appli du PC dans une vue web, liens ouverts dans Safari ; appui long à trois doigts pour changer de PC. Demande la version de PokéVeille sur le PC qui contient le compagnon.",
+      "downloadURL": "https://github.com/james3756/PokeVeille-source/releases/download/v1.0.0/PokeVeille.ipa",
+      "size": 161946
+    }
+  ],
+  "news": []
+}
