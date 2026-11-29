@@ -18,21 +18,21 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.1.0",
+          "buildVersion": "5",
+          "date": "2026-11-29",
+          "localizedDescription": "Marche aussi hors de chez toi : à chaque ouverture sur le Wi-Fi de la maison, l’appli garde une copie de PokéVeille et de tes données ; ailleurs (4G, autre Wi-Fi, mode avion), elle s’ouvre quand même avec cette copie, une pastille dit de quand datent les données, rien ne se modifie, et tout se remet à jour de retour sur ton Wi-Fi (il faut l’exe du PC qui va avec). Aussi : tirer vers le bas actualise sans revenir à l’Accueil, toucher la barre d’état remonte en haut, la bande du bas prend la couleur de la barre d’onglets, « PC injoignable » parle du pare-feu de Windows, et l’écran d’appairage dit où trouver le code sur le PC.",
+          "downloadURL": "https://github.com/james3756/PokeVeille-source/releases/download/v1.1.0/PokeVeille.ipa",
+          "size": 204583,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.0.2",
           "buildVersion": "3",
           "date": "2026-11-28",
           "localizedDescription": "Écrans de l’appli refaits : l’écran d’appairage, « PC injoignable » et l’attente de connexion tiennent dans l’écran à toutes les tailles d’iPhone (en 1.0.1, le texte débordait des deux côtés et le champ d’adresse prenait presque toute la hauteur) ; « Connecter » reste au-dessus du clavier.",
           "downloadURL": "https://github.com/james3756/PokeVeille-source/releases/download/v1.0.2/PokeVeille.ipa",
           "size": 171427,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "1.0.1",
-          "buildVersion": "2",
-          "date": "2026-11-28",
-          "localizedDescription": "Le nom de l’appli s’écrit sans accent (« PokeVeille ») : SideStore refusait d’installer la 1.0.0, Apple n’acceptant pas d’accent dans le nom d’identifiant d’une appli. Sinon identique à la 1.0.0 : appairage par l’adresse du PC et un code à 6 chiffres, l’appli du PC dans une vue web, liens ouverts dans Safari ; appui long à trois doigts pour changer de PC.",
-          "downloadURL": "https://github.com/james3756/PokeVeille-source/releases/download/v1.0.1/PokeVeille.ipa",
-          "size": 161950,
           "minOSVersion": "16.4"
         }
       ],
@@ -43,11 +43,11 @@
           "NSCameraUsageDescription": "PokéVeille peut prendre une photo quand une page de l’appli te le propose."
         }
       },
-      "version": "1.0.2",
-      "versionDate": "2026-11-28",
-      "versionDescription": "Écrans de l’appli refaits : l’écran d’appairage, « PC injoignable » et l’attente de connexion tiennent dans l’écran à toutes les tailles d’iPhone (en 1.0.1, le texte débordait des deux côtés et le champ d’adresse prenait presque toute la hauteur) ; « Connecter » reste au-dessus du clavier.",
-      "downloadURL": "https://github.com/james3756/PokeVeille-source/releases/download/v1.0.2/PokeVeille.ipa",
-      "size": 171427
+      "version": "1.1.0",
+      "versionDate": "2026-11-29",
+      "versionDescription": "Marche aussi hors de chez toi : à chaque ouverture sur le Wi-Fi de la maison, l’appli garde une copie de PokéVeille et de tes données ; ailleurs (4G, autre Wi-Fi, mode avion), elle s’ouvre quand même avec cette copie, une pastille dit de quand datent les données, rien ne se modifie, et tout se remet à jour de retour sur ton Wi-Fi (il faut l’exe du PC qui va avec). Aussi : tirer vers le bas actualise sans revenir à l’Accueil, toucher la barre d’état remonte en haut, la bande du bas prend la couleur de la barre d’onglets, « PC injoignable » parle du pare-feu de Windows, et l’écran d’appairage dit où trouver le code sur le PC.",
+      "downloadURL": "https://github.com/james3756/PokeVeille-source/releases/download/v1.1.0/PokeVeille.ipa",
+      "size": 204583
     }
   ],
   "news": []
